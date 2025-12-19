@@ -19,6 +19,7 @@ function Footer() {
           <h3> support </h3>
           <p> exclusive@gmail.com </p>
           <p> +88015-88888-9999 </p>
+          <p> +996 555 55 55</p>
         </div>
         <div className="info3">
           <h3> account </h3>
